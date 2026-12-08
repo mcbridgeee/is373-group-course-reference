@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "_entry.html" import entry_item %}
-{% block title %}{{ q or 'Compare' }} · Cheetsheet{% endblock %}
+{% block title %}{{ q or 'Compare' }} · Cheat sheet{% endblock %}
 {% block main %}
 <div class="intro"><h1>Meaning vs. exact words</h1><p>Type a question to see what each kind of search finds. Meaning search catches questions worded differently from the guides, while exact-word search only finds cards that share your words.</p></div>
 <form class="search" method="get" action="/search" role="search">
