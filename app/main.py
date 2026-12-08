@@ -1,4 +1,4 @@
-"""Cheetsheet: the IS373 course reference web app."""
+"""Cheat sheet: the IS373 course reference web app."""
 
 import re
 from datetime import datetime
@@ -69,7 +69,7 @@ def create_app(
         raise RuntimeError("Set APP_SECRET in .env before running on a server.")
     db.initialize(settings.database)
     app = FastAPI(
-        title="Cheetsheet: IS373 course reference", docs_url=None, redoc_url=None
+        title="Cheat sheet: IS373 course reference", docs_url=None, redoc_url=None
     )
 
     app.mount(

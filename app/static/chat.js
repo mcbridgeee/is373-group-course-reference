@@ -1,4 +1,4 @@
-/* Cheetsheet chat: Enter sends, follow-ups stay in the thread, and replies
+/* Cheat sheet chat: Enter sends, follow-ups stay in the thread, and replies
    and their sources come from /ask. */
 (function () {
   var thread = document.querySelector("[data-thread]");
@@ -143,7 +143,7 @@
         save(); remember(q);
       }).catch(function () {
         delete pending.dataset.pending;
-        w.textContent = "Cheetsheet couldn’t load this reply. ";
+        w.textContent = "Cheat sheet couldn’t load this reply. ";
         var retry = document.createElement("button");
         retry.type = "button";
         retry.className = "retry";

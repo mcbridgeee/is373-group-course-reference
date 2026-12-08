@@ -32,7 +32,7 @@
   {% for entry in turn.results %}{{ entry_card(entry, loop.first and not (ans and ans.html)) }}{% endfor %}
   <p class="turn-foot"><a href="/search?q={{ turn.q | urlencode }}">Compare meaning and exact-word results</a></p>
   {% elif not (ans and (ans.html or ans.error)) %}
-  <div class="none" role="status"><b>{{ no_match }}.</b><span>Nothing in the class material covers "{{ turn.q }}". Cheetsheet only answers from the course sources it was built from, so it won't guess.{% if turn.mode == 'meaning' %} You can also try exact words.{% endif %}</span></div>
+  <div class="none" role="status"><b>{{ no_match }}.</b><span>Nothing in the class material covers "{{ turn.q }}". Cheat sheet only answers from the course sources it was built from, so it won't guess.{% if turn.mode == 'meaning' %} You can also try exact words.{% endif %}</span></div>
   {% endif %}
   {% endif %}
 </div>
