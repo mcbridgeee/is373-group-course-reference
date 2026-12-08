@@ -10,15 +10,27 @@ This repository is our one shared record for Plan, Build, Checked Release and Im
 
 ## Who does what
 
-The team split the work three ways on Dec 7. Each area has one owner and a teammate who reviews it.
+Dhruvi wrote the Dec 7 plan that split the work three ways, set the minimum for the final and wrote the five evaluation questions below. Earlier, Ann's review ([#1](https://github.com/mcbridgeee/is373-group-course-reference/issues/1)) shaped how re-imports work (story 5, E7), and Dhruvi's review ([#2](https://github.com/mcbridgeee/is373-group-course-reference/issues/2)) made the search checks measurable (E1, E2, E5). Each area has one owner and a teammate who reviews it.
 
 | Area | Owner | Issues | Status |
 | --- | --- | --- | --- |
 | Sources: import S01 to S05 from GitHub, split into sections, skip unchanged re-imports, embed every section in SQLite (sqlite-vec) | Ann | [#5](https://github.com/mcbridgeee/is373-group-course-reference/issues/5), [#24](https://github.com/mcbridgeee/is373-group-course-reference/pull/24) | merged, hosted: 5 sources, 68 sections |
-| Student experience: chat design, history, suggested questions, loading and error states, citations, phone layout, accessibility, the five evaluation questions | Dhruvi | [#29](https://github.com/mcbridgeee/is373-group-course-reference/issues/29) | in progress |
+| Task plan, then the student experience: chat design, history, suggested questions, loading and error states, citations, phone layout, accessibility, the five evaluation questions | Dhruvi | [#29](https://github.com/mcbridgeee/is373-group-course-reference/issues/29) | in progress |
 | Backend: retrieval, grounded answers with Groq, hosting and deploys | Bridget | [#22](https://github.com/mcbridgeee/is373-group-course-reference/issues/22), [#27](https://github.com/mcbridgeee/is373-group-course-reference/issues/27), [#9](https://github.com/mcbridgeee/is373-group-course-reference/issues/9) | merged, hosted |
 | AI drafting of reference entries | Dhruvi | [#6](https://github.com/mcbridgeee/is373-group-course-reference/issues/6) | first version in [#15](https://github.com/mcbridgeee/is373-group-course-reference/pull/15); Dhruvi's version planned |
 | Review queue, keyword vs. vector search, app skeleton and CI | Bridget | [#4](https://github.com/mcbridgeee/is373-group-course-reference/issues/4), [#7](https://github.com/mcbridgeee/is373-group-course-reference/issues/7), [#8](https://github.com/mcbridgeee/is373-group-course-reference/issues/8) | merged, checked in CI |
+
+## Evaluation questions (Dhruvi, Dec 7)
+
+For every answer we check: is it supported by the retrieved text, does the citation open the right GitHub file, were the right sections retrieved, and does it avoid inventing anything.
+
+| Question | What to check | Result |
+| --- | --- | --- |
+| How do I create a Git branch? | Correct GitHub source retrieved | planned |
+| How do I deploy using Docker? | Correct deployment documentation retrieved | planned |
+| What is a pull request? | Relevant explanation and citation | planned |
+| How do I configure HTTPS with Traefik? | Relevant hosting guide retrieved | planned |
+| What is the university's grading policy for an unrelated course? | Says it doesn't have that information | planned |
 
 ## Run it locally
 
